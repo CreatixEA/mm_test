@@ -1,5 +1,7 @@
 # Test de MCAR
 
+DISCLAIMER : Généré à l'aide de ChatGPT 5 : https://chatgpt.com/share/68d572ed-4bdc-8013-8c7c-e4ab7671ee31
+
 Pour tester la capacité d'un mécanisme à distinguer des données manquantes, on simule des données à partir d'un mécanisme MCAR (manquant complètement aléatoirement) et d'un mécanisme MAR (manquant aléatoirement selon une distribution normale). On compare ensuite les résultats obtenus avec le mécanisme réel.
 
 ## Simulation
