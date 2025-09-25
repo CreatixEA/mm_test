@@ -1,0 +1,21 @@
+[project]
+name = "mm-test"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Emilien ARNAUD",email = "emilien.arnaud@u-picardie.fr"}
+]
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "pandas (>=2.3.2,<3.0.0)",
+    "scipy (>=1.16.2,<2.0.0)",
+    "scikit-learn (>=1.7.2,<2.0.0)",
+    "statsmodels (>=0.14.5,<0.15.0)",
+    "patsy (>=1.0.1,<2.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

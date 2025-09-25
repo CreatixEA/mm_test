@@ -1,0 +1,6 @@
+,Y_MCAR,Y_MAR,Y_MNAR
+Vérité (mécanisme),MCAR,MAR,MNAR
+Logistic LR,p=0.86 (n.s.),p=0 (rej.),p=7.52e-194 (rej.)
+Univarié Holm,p=0.68 (n.s.),p=0 (rej.),p=6.38e-90 (rej.)
+Permutation RF,p=0.881 (n.s.),p=0.0099 (rej.),p=0.0099 (rej.)
+Hotelling T²,p=0.763 (n.s.),p=1.11e-16 (rej.),p=1.11e-16 (rej.)
